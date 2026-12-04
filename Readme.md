@@ -13,7 +13,7 @@ Esse trabalho foi desenvolvido para colocar em prática o que estamos aprendendo
 ## 2. Integrantes do grupo
 Jonathan de carvalho faria 
 Samir Gamal Dahrouge
-Saulo
+Saulo Augusto Guimarães dos Santos
 
 
 ## 3. Objetivos
@@ -50,7 +50,7 @@ O sistema atende aos seguintes requisitos funcionais do projeto:
 
 ## 6. Como o projeto está organizado
 
-Para deixar o código mais fácil de entender e dar manutenção, separamos cada parte em arquivos `.h` e `.c`:
+Para deixar o código mais fácil de entender , separamos cada parte em arquivos `.h` e `.c`:
 
 ```text
 Bar-da-julia/
@@ -71,7 +71,7 @@ Para guardar os dados do produto (nome, preço, estoque e estoque mínimo), cria
 
 ## 7. Testes com MinUnit
 
-Para ter certeza de que as funções estavam funcionando do jeito certo, usamos o **MinUnit**. Adaptamos ele para mostrar no terminal quais testes passaram (`[SUCESSO]`), quais deram erro (`[FALHA]`) e o resumo final.
+Para ter certeza de que as funções estavam funcionando do jeito certo, usamos o **MinUnit**.  o resumo final.
 
 Os testes criados no arquivo `testes.c` são:
 

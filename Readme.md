@@ -11,9 +11,10 @@ Com ele, é possível cadastrar produtos, controlar a quantidade que tem no esto
 Esse trabalho foi desenvolvido para colocar em prática o que estamos aprendendo nas aulas de programação em C, como divisão do código em arquivos, uso de `struct`, testes automatizados, documentação e uso do Git/GitHub.
 
 ## 2. Integrantes do grupo
-Jonathan de carvalho faria 
-Samir Gamal Dahrouge
-Saulo Augusto Guimarães dos Santos
+Jonathan de carvalho faria, 
+Samir Gamal Dahrouge,
+Saulo Augusto Guimarães dos Santos,
+
 
 
 ## 3. Objetivos

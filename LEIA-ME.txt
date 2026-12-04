@@ -1,0 +1,24 @@
+PROJETO DE TESTES - BAR DA JULIA
+
+ARQUIVOS
+- main.c: ponto de entrada do programa.
+- testes.c / testes.h: seis casos de teste (CT01 a CT06).
+- minunit.h: macros simples inspiradas no MinUnit.
+- produto.c / produto.h: cadastro de produto e consulta/alerta de estoque.
+- vendas.c / vendas.h: registro de venda e baixa do estoque.
+- login.c / login.h: validacao didatica de login e permissao.
+
+COMO USAR NO DEV-C++
+1. Crie um projeto novo do tipo Console Application, em linguagem C.
+2. Salve o projeto em uma pasta.
+3. Adicione ao projeto TODOS os arquivos .c: main.c, testes.c, produto.c, vendas.c e login.c.
+4. Deixe os arquivos .h na mesma pasta. Eles sao incluidos automaticamente pelo codigo; nao precisam ser compilados separadamente.
+5. Se o Dev-C++ criou um main.c automaticamente, substitua o conteudo pelo main.c desta pasta.
+6. Compile e execute.
+
+RESULTADO ESPERADO
+Todos os testes foram executados com sucesso!
+Testes executados: 6
+
+OBSERVACAO
+Este e um prototipo didatico: nao possui banco de dados, interface grafica ou armazenamento permanente. O login usa credenciais ficticias no codigo (funcionario / 1234). O teste CT02 calcula o valor da venda; nao valida forma de pagamento.

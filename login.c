@@ -1,3 +1,8 @@
+/**
+ * @file login.c
+ * @brief Implementação da validação de login e verificação de permissões de perfil.
+ */
+
 #include <string.h>
 #include "produto.h"
 #include "login.h"

@@ -1,3 +1,8 @@
+/**
+ * @file vendas.c
+ * @brief Implementação do processamento de vendas e atualização automática de estoque.
+ */
+
 #include "produto.h"
 #include "vendas.h"
 

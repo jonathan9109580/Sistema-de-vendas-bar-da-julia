@@ -1,3 +1,8 @@
+/**
+ * @file produto.c
+ * @brief Implementação das operações de cadastro e consulta de estoque de produtos.
+ */
+
 #include <string.h>
 #include "produto.h"
 

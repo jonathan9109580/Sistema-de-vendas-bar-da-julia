@@ -1,3 +1,8 @@
+/**
+ * @file testes.c
+ * @brief Implementação dos casos de teste unitários (CT01 a CT06) utilizando MinUnit.
+ */
+
 #include <string.h>
 #include "minunit.h"
 #include "produto.h"
@@ -6,8 +11,13 @@
 #include "testes.h"
 
 int testes_executados = 0;
+int testes_sucesso = 0;
+int testes_falha = 0;
 
-/* CT01 - Cadastrar produto (RF01). */
+/**
+ * @brief CT01 - Valida o cadastro de produto pela proprietária (RF01).
+ * @return char* 0 se passar, ou mensagem de erro.
+ */
 static char *testeCadastrarProduto(void) {
     limparDados();
     int resultado = cadastrarProduto(PROPRIETARIA, "Cerveja", 10.00f, 20, 5);
@@ -19,7 +29,10 @@ static char *testeCadastrarProduto(void) {
     return 0;
 }
 
-/* CT02 - Registrar venda (RF02). */
+/**
+ * @brief CT02 - Valida o registro de venda e cálculo do valor total (RF02).
+ * @return char* 0 se passar, ou mensagem de erro.
+ */
 static char *testeRegistrarVenda(void) {
     limparDados();
     cadastrarProduto(PROPRIETARIA, "Cerveja", 10.00f, 20, 5);
@@ -31,7 +44,10 @@ static char *testeRegistrarVenda(void) {
     return 0;
 }
 
-/* CT03 - Atualizar estoque (RF03). */
+/**
+ * @brief CT03 - Valida a dedução automática do estoque após venda (RF03).
+ * @return char* 0 se passar, ou mensagem de erro.
+ */
 static char *testeAtualizarEstoque(void) {
     limparDados();
     cadastrarProduto(PROPRIETARIA, "Cerveja", 10.00f, 20, 5);
@@ -42,7 +58,10 @@ static char *testeAtualizarEstoque(void) {
     return 0;
 }
 
-/* CT04 - Alerta de estoque baixo (RF04). */
+/**
+ * @brief CT04 - Valida o disparo de alerta quando o estoque atinge nível mínimo (RF04).
+ * @return char* 0 se passar, ou mensagem de erro.
+ */
 static char *testeAlertaEstoqueBaixo(void) {
     limparDados();
     cadastrarProduto(PROPRIETARIA, "Cerveja", 10.00f, 6, 5);
@@ -54,14 +73,20 @@ static char *testeAlertaEstoqueBaixo(void) {
     return 0;
 }
 
-/* CT05 - Login invalido (RF08). */
+/**
+ * @brief CT05 - Valida o bloqueio de acesso ao informar senha incorreta (RF08).
+ * @return char* 0 se passar, ou mensagem de erro.
+ */
 static char *testeLoginInvalido(void) {
     int resultado = fazerLogin("funcionario", "senhaerrada");
     mu_assert("CT05: O sistema deveria negar o acesso", resultado == 0);
     return 0;
 }
 
-/* CT06 - Permissao do funcionario (RF08). */
+/**
+ * @brief CT06 - Valida a restrição de cadastro de produtos para funcionários (RF08).
+ * @return char* 0 se passar, ou mensagem de erro.
+ */
 static char *testePermissaoFuncionario(void) {
     int resultado = podeCadastrarProduto(FUNCIONARIO);
     mu_assert("CT06: Funcionario nao deveria cadastrar produtos", resultado == 0);
